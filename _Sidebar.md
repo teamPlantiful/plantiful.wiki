@@ -1,6 +1,6 @@
 ## 팀 문화
 
-🤝 [Ground Rule]()
+🤝 [Ground Rule](https://github.com/teamPlantiful/plantiful/wiki/Ground-Rule)
 
 ## 협업 방식
 
