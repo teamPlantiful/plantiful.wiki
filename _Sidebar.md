@@ -8,6 +8,6 @@
 
 ## 개발 문서
 
-🏁 [useEffect 경쟁 상태와 실행 규칙](https://github.com/teamPlantiful/plantiful/wiki/useEffect-%EA%B2%BD%EC%9F%81%EC%83%81%ED%83%9C%EC%99%80-%EC%8B%A4%ED%96%89%EA%B7%9C%EC%B9%99)
+🏁 [useEffect 경쟁 상태와 실행 규칙](https://github.com/teamPlantiful/plantiful/wiki/useEffect-%EA%B2%BD%EC%9F%81-%EC%83%81%ED%83%9C%EC%99%80-%EC%8B%A4%ED%96%89%EA%B7%9C%EC%B9%99)
 
 🌐 [서버 액션과 라우트 핸들러](https://github.com/teamPlantiful/plantiful/wiki/%EC%84%9C%EB%B2%84-%EC%95%A1%EC%85%98%EA%B3%BC-%EB%9D%BC%EC%9A%B0%ED%8A%B8-%ED%95%B8%EB%93%A4%EB%9F%AC)
