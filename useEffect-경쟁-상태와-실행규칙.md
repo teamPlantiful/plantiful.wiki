@@ -182,7 +182,7 @@ useEffect(() => {
 return () => ws.close();
 ```
 
-1. 추가 안전 장치: Connection ID / 플래그
+2. 추가 안전 장치: Connection ID / 플래그
 
 ```tsx
 const connIdRef = useRef(0);
