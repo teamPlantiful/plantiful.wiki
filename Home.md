@@ -1,4 +1,4 @@
-<img width="full" height="700" alt="1" src="https://github.com/user-attachments/assets/9ca613be-037c-4805-bae8-c2ec2fd1fc7d" />
+<img width="full" height="full" alt="1" src="https://github.com/user-attachments/assets/9ca613be-037c-4805-bae8-c2ec2fd1fc7d" />
 
 
 ## 🌿 프로젝트 소개
