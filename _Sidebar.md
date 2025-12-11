@@ -5,6 +5,7 @@
 ## 협업 방식
 
 🪧 [Git Branch 전략](https://github.com/teamPlantiful/plantiful/wiki/Git-Branch-%EC%A0%84%EB%9E%B5)
+🌱 [팀 노션](https://near-citipati-819.notion.site/Plantiful-29cf97cc473d8080a89ef8803c18ff0e?source=copy_link)
 
 ## 개발 문서
 
