@@ -12,3 +12,4 @@
 🌐 [서버 액션과 라우트 핸들러](https://github.com/teamPlantiful/plantiful/wiki/%EC%84%9C%EB%B2%84-%EC%95%A1%EC%85%98%EA%B3%BC-%EB%9D%BC%EC%9A%B0%ED%8A%B8-%ED%95%B8%EB%93%A4%EB%9F%AC)<br/>
 ♾️ [무한 스크롤 구현하기](https://github.com/teamPlantiful/plantiful/wiki/%EB%AC%B4%ED%95%9C-%EC%8A%A4%ED%81%AC%EB%A1%A4-%EA%B5%AC%ED%98%84%ED%95%98%EA%B8%B0)<br/>
 📤 [Server Action과 TanStack Query]()<br/>
+📜 [Offset vs Cursor : 어떤 방식이 더 좋을까?]()<br/>
